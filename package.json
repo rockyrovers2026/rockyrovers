@@ -1,0 +1,29 @@
+{
+  "name": "rocky-rovers-website",
+  "version": "1.0.0",
+  "description": "A website to showcase the research project and robotics development for the FLL Unearthed competition by the Rocky Rovers team.",
+  "main": "src/index.tsx",
+  "scripts": {
+    "start": "vite",
+    "build": "vite build",
+    "serve": "vite preview"
+  },
+  "dependencies": {
+    "react": "^17.0.2",
+    "react-dom": "^17.0.2",
+    "react-router-dom": "^5.3.0"
+  },
+  "devDependencies": {
+    "typescript": "^4.4.3",
+    "vite": "^2.5.0",
+    "@vitejs/plugin-react": "^1.0.0"
+  },
+  "keywords": [
+    "FLL",
+    "robotics",
+    "research",
+    "Rocky Rovers"
+  ],
+  "author": "Rocky Rovers Team",
+  "license": "MIT"
+}
